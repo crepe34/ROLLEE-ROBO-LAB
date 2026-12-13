@@ -13,8 +13,8 @@ body:
   - type: input
     id: version
     attributes:
-      label: DOWEE version
-      description: Shown at the top of the teacher dashboard, e.g. v1.0.0-beta.1.
+      label: ROLLEE version
+      description: Shown at the top of the teacher dashboard, e.g. v1.0.0-beta.2.
   - type: dropdown
     id: where
     attributes:

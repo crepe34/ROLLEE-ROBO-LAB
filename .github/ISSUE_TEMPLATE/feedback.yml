@@ -1,11 +1,11 @@
 name: Feedback
-description: Tell us what works, what doesn't, and what you'd like in DOWEE. (The 💬 button in DOWEE fills this in for you.)
+description: Tell us what works, what doesn't, and what you'd like in ROLLEE. (The 💬 button in ROLLEE fills this in for you.)
 title: "[Feedback] "
 labels: ["feedback", "beta"]
 body:
   - type: markdown
     attributes:
-      value: Thank you for trying the DOWEE beta! Short is fine. Please don't include students' full names or other personal details.
+      value: Thank you for trying the ROLLEE beta! Short is fine. Please don't include students' full names or other personal details.
   - type: dropdown
     id: kind
     attributes:
@@ -28,7 +28,7 @@ body:
     id: context
     attributes:
       label: Version and setup
-      description: Filled in by DOWEE (version, playground, lesson, browser). Add anything else that helps, e.g. how many students.
+      description: Filled in by ROLLEE (version, playground, lesson, browser). Add anything else that helps, e.g. how many students.
       render: text
   - type: dropdown
     id: role

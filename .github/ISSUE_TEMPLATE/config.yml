@@ -2,8 +2,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Report a security problem privately
-    url: https://github.com/crepe34/DOWEE-ROBO-LAB/security/advisories/new
+    url: https://github.com/crepe34/ROLLEE-ROBO-LAB/security/advisories/new
     about: Please don't post security problems in public issues. See SECURITY.md.
   - name: See what's coming
-    url: https://github.com/crepe34/DOWEE-ROBO-LAB/issues?q=is%3Aissue+label%3Aroadmap
+    url: https://github.com/crepe34/ROLLEE-ROBO-LAB/issues?q=is%3Aissue+label%3Aroadmap
     about: The roadmap. Add a 👍 to the parts you want most.

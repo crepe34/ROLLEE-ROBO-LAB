@@ -1,6 +1,6 @@
 # Third-party software
 
-DOWEE bundles these libraries in `server/public/vendor/` so the classroom works without internet:
+ROLLEE bundles these libraries in `server/public/vendor/` so the classroom works without internet:
 
 | Library | Version | License | Used for |
 | --- | --- | --- | --- |
