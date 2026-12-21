@@ -1,6 +1,36 @@
 # Changelog
 
-## 1.0.0-beta.2
+## 1.0.0
+
+The first full release of ROLLEE, the virtual Arduino robot lab for classrooms. Students program Rollee, a 10 × 10 cm Arduino robot, with blocks or Arduino code, and the teacher hosts the class from their laptop over the school Wi-Fi.
+
+**What's in ROLLEE 1.0**
+- **Four step-by-step courses**, in which every student builds one program of their own: **Arduino basics** (6 steps, the Test lab), **Line following** (8 steps, up to a PID racer), **Sumo** (8 steps, against four opponents with real mini-sumo strategies) and **RC car + soccer** (9 steps, new in 1.0).
+- **Blocks or Arduino C**, with the real Arduino code shown under the blocks, and every course step worded for both.
+- **Predict → Run → Investigate → Modify → Make** in every lesson, missions with stars, hints, Catch up, and fix-the-bug challenges.
+- **The classroom:** students join by link or QR code, and the teacher sees everyone live, plans lessons (or loads a course plan), shows matches on the projector, and downloads results.
+- **A Windows desktop app**, or a small Node.js server for Mac and Linux. No internet or accounts needed.
+- **Real-robot behaviour:** motors, batteries and sensors behave like the real parts, and "Competition day" makes every robot a little different.
+
+**New since 1.0.0-beta.2** (that beta was never published on its own; its notes are below)
+- **The RC car + soccer course.** RC race and Robot soccer are open, with a 9-step course in which every student writes the program inside a real Bluetooth RC car:
+  - listen to the phone (`Serial.read()`), forward and stop, a `switch` for every key, and speed levels from the speed slider (`map()`);
+  - smooth driving with a ramp, and a failsafe that stops the car by itself when the signal is lost (`millis()`);
+  - then race the computer cars, take the same car onto the soccer field, and play a match.
+  It has a block version of every step, its own Blocks wording, and a course plan with a "Talk about it" question for each step.
+- **The controller works like a phone RC app.** A held key repeats its letter every 200 ms, and letting go sends S once. A new **📡 Lose the signal** button on the pad stops all letters, to test a failsafe.
+- **The AI striker.** A smarter computer player for Robot soccer: it lines up its shots, backs off when it's stuck, and drops back to defend. Pick it as the opponent, or on the dashboard's Arena tab.
+- **A new fix-the-bug: "The car never stops".** The failsafe check is in the wrong place.
+- **ROLLEE-styled "are you sure?" boxes** replace the browser's own pop-ups for Catch up and Load a course plan.
+
+**Changed**
+- **Robot soccer has a lack-of-progress rule**, like RoboCup Junior: a ball that hasn't moved for 5 seconds is put on the nearest free spot, so a match never gets stuck in a corner.
+- **The Obstacle room is hidden** until its course is ready, together with its lessons and samples. Classes that used it open their other playgrounds, and the Blocks track has 9 lessons.
+- Nothing is "Coming soon" any more, so the dashboard's **Preview unfinished playgrounds** setting is gone.
+- The RC class type is called **RC car + soccer**, and new RC classes start with the course.
+- The release on GitHub is a full release, not a pre-release.
+
+## 1.0.0-beta.2 (not published on its own: everything is in 1.0.0)
 
 The first public beta of ROLLEE. (1.0.0-beta.1 was a test build under the old name, DOWEE, and was never published. Everything in it is in this release too: see its notes below.)
 
