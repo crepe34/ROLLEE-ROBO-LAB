@@ -22,6 +22,7 @@ The first full release of ROLLEE, the virtual Arduino robot lab for classrooms. 
 - **The AI striker.** A smarter computer player for Robot soccer: it lines up its shots, backs off when it's stuck, and drops back to defend. Pick it as the opponent, or on the dashboard's Arena tab.
 - **A new fix-the-bug: "The car never stops".** The failsafe check is in the wrong place.
 - **ROLLEE-styled "are you sure?" boxes** replace the browser's own pop-ups for Catch up and Load a course plan.
+- **Easier to read and to tap** (checked against WCAG 2.2 AA): darker text on the teal tabs, the logo and the join screen, a deeper pink behind white button text, darker code comments and line numbers, bigger code text (14 px), buttons at least 32 px tall (44 px on touch screens) and bigger checkboxes, and screen readers now hear the tabs as tabs.
 
 **Changed**
 - **Robot soccer has a lack-of-progress rule**, like RoboCup Junior: a ball that hasn't moved for 5 seconds is put on the nearest free spot, so a match never gets stuck in a corner.
